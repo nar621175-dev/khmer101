@@ -1,0 +1,2911 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khmer101 - Watch Movies & TV Series Online</title>
+    <!-- icon link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Angkor&family=Dangrek&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- css style  -->
+    <link rel="stylesheet" href="style-kh.css" />
+  </head>
+  <body>
+    <!-- HEADER & STICKY NAVIGATION -->
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="#hero" class="brand-logo">Khmer<span>101</span></a>
+
+        <nav class="nav-menu">
+          <a href="#hero" class="nav-item active">ទំព័រដើម</a>
+          <a href="#featured" class="nav-item">ភាពយន្ត</a>
+          <a href="#trending" class="nav-item">ពេញនិយម</a>
+          <a href="#top-rated" class="nav-item">វាយតម្លៃខ្ពស់</a>
+          <a href="#genres" class="nav-item">ប្រភេទ</a>
+          <a href="#coming-soon" class="nav-item">ឆាប់ៗនេះ</a>
+          <a href="#contact" class="nav-item">ទំនាក់ទំនង</a>
+        </nav>
+
+        <div class="header-actions">
+          <form action="#search" class="nav-search">
+            <input
+              type="text"
+              placeholder="ស្វែងរកភាពយន្ត..."
+              aria-label="Search"
+            />
+          </form>
+          <a href="login-kh.html" class="btn-login">ចូលគណនី</a>
+          <div class="translate-fun">
+            <a href="index-kh.html"
+              ><img
+                src="assets/img/flag/cambodia_flag.jpg"
+                alt="flag"
+                class="translate"
+            /></a>
+            <a href="index.html"
+              ><img
+                src="assets/img/flag/british_flag.jpg"
+                alt="flag"
+                class="translate"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO CINEMATIC BANNER -->
+    <section class="hero-banner" id="hero">
+      <div class="hero-content animate-fade-in">
+        <div class="hero-details">
+          <span class="hero-badge">#1 កំពុងចាក់ផ្សាយពេញនិយមនៅកម្ពុជា</span>
+          <h1 class="hero-title">រោងភាពយន្តអង្គរ៖ វិញ្ញាណដូនតា</h1>
+
+          <div class="hero-meta">
+            <span class="imdb-rating">⭐ 9.6 / 10</span>
+            <span class="meta-item">2026</span>
+            <span class="meta-item">2h 38m</span>
+            <span class="meta-badge hd">4K ULTRA HD</span>
+            <span class="meta-badge">ខ្មែរ / អង់គ្លេស</span>
+            <span class="meta-badge">១២+</span>
+          </div>
+
+          <p class="hero-description">
+            នៅទីក្រុងអង្គរសម័យបុរាណ
+            អ្នកការពារដ៏មានរឿងព្រេងនិទានម្នាក់បានភ្ញាក់ឡើង
+            ដើម្បីការពារវត្ថុបុរាណដ៏ពិសិដ្ឋរបស់កម្ពុជាពីក្រុមឧក្រិដ្ឋជនអន្តរជាតិដ៏កំណាច។
+            នេះគឺជាទស្សនីយភាពដ៏អស្ចារ្យដែលរួមបញ្ចូលនូវសិល្បៈក្បាច់គុនបុរាណ
+            រូបភាពដ៏ទំនើបប្លែកភ្នែក និងជ័យជម្នះដ៏រំជួលចិត្ត។
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#featured" class="btn-hero-primary">▶​​ ទស្សនាឥឡូវនេះ</a>
+            <a href="#plans" class="btn-hero-secondary">+ បញ្ជីរបស់ខ្ញុំ</a>
+            <a href="#featured" class="btn-hero-secondary"
+              >🎬 ទស្សនាវីដេអូផ្សព្វផ្សាយ</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEARCH BAR & CATEGORY TAGS -->
+    <section class="search-section" id="search">
+      <div class="search-container">
+        <div class="main-search-bar">
+          <input
+            type="text"
+            placeholder="ស្វែងរកភាពយន្តខ្មែរ ហូលីវូដ និងអាស៊ីជាង ១០,០០០ រឿង..."
+          />
+          <button type="submit">ស្វែងរក</button>
+        </div>
+
+        <div class="category-tags">
+          <button class="tag-btn active">ភាពយន្តទាំងអស់</button>
+          <button class="tag-btn">សកម្មភាព</button>
+          <button class="tag-btn">កំប្លែង</button>
+          <button class="tag-btn">រឿងភាគ</button>
+          <button class="tag-btn">ស្នេហា</button>
+          <button class="tag-btn">ដំណើរផ្សងព្រេង</button>
+          <button class="tag-btn">ស្រមើស្រមៃ</button>
+          <button class="tag-btn">គំនូរជីវចល</button>
+          <button class="tag-btn">វិទ្យាសាស្ត្រ</button>
+          <button class="tag-btn">រន្ធត់</button>
+          <button class="tag-btn">ឧក្រិដ្ឋកម្ម</button>
+          <button class="tag-btn">ភាពយន្តឯកសារ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED MOVIES (12 CARDS)-->
+    <section class="section-container bg-dark" id="featured">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ភាពយន្តលេចធ្លោ</h2>
+          <p class="section-subtitle">
+            ភាពយន្តល្បីៗដែលត្រូវបានជ្រើសរើសយ៉ាងពិសេសសម្រាប់អ្នកជាវ Khmer101
+          </p>
+        </div>
+        <a href="#genres" class="view-all-link">មើលភាពយន្តទាំងអស់ →</a>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Card 1 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Khmer Movies/ម៉ែក្រឡាភ្លើង.jpg"
+              alt="ម៉ែក្រឡាភ្លើង"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ម៉ែក្រឡាភ្លើង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៨</span>
+              <span>២០២៥</span>
+              <span>១ម៉ោង ២០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / រឿងព្រេង</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Khmer Movies/ព្រះនាងមុខធ្យូង.jpg"
+              alt="ព្រះនាងមុខធ្យូង"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ព្រះនាងមុខធ្យូង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៤</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៥៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងរន្ធត់ / រឿងស្នេហា</span>
+              <span class="badge-age">១៨+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Japanese Movies/From_Me_To_You.jpg"
+              alt="From_Me_To_You"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ពីខ្ញុំទៅអ្នក</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.២</span>
+              <span>២០២៥</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Korean Movies/true_Beauty.jpg"
+              alt="true_Beauty"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">សម្រស់ពិត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ០៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / មនោសញ្ចេតនា</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Chinese Movies/Hidden_Love.jpg"
+              alt="Hidden_Love"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ស្នេហាលាក់កំបាំង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ៣០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">ស្រមើស្រមៃ​ / វូសៀ</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Khmer Movies/កូននេនម្តាយខ្មោច.avif"
+              alt="កូននេនម្តាយខ្មោច"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">កូននេនម្តាយខ្មោច</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៦</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៥០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / កំប្លែង</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Chinese Movies/Moonlight.jpg"
+              alt="Moonlight"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ពន្លឺព្រះចន្ទ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៤</span>
+              <span>២០២៥</span>
+              <span>២ម៉ោង ៤៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img src="assets/img/Japanese Movies/Timeless.jpg" alt="Timeless" />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">អមតៈ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៧</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៤៨នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">អាថ៌កំបាំង / រន្ធត់</span>
+              <span class="badge-age">ទាំងអស់</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 9 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img src="assets/img/Khmer Movies/បងអាឆ្កួត.avif" alt="បងអាឆ្កួត" />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">បងអាឆ្កួត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៦</span>
+              <span>២ម៉ោង ០២នាទ</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">អារម្មណ៍ / បែបអារម្មណ៍</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 10 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Korean Movies/Love_Untangled.jpg"
+              alt="Love_Untangled"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">រឿងស្នេហាយកបែន</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៣</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៤០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងស្នេហា</span>
+              <span class="badge-age">ទាំងអស់</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 11 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Japanese Movies/Love_Go_Go_Go.jpg"
+              alt="Love_Go_Go_Go"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ស្នេហានិរន្ត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៩</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / អារម្មណ៍</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 12 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Khmer Movies/ប្រេតញីស៊ីកូនម្តង៥.jpg"
+              alt="ប្រេតញីស៊ីកូនម្តង៥"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ប្រេតញីស៊ីកូនម្តង៥</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៥</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ០០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Chinese Movies/My_Journey_to_You.jpg"
+              alt="My_Journey_to_You"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ចំណងស្នេហ៍ឃាតកស្រី</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៥</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ០០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Korean Movies/All_Of_Us_Are_Dead.jpg"
+              alt="All_Of_Us_Are_Dead"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">យើងទាំងអស់គ្នាបានស្លាប់</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៥</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ០០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់ / សកម្មភាព</span>
+              <span class="badge-age">១៨+</span>
+            </div>
+          </div>
+        </article>
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="assets/img/Japanese Movies/The_Time_With_You.jpg"
+              alt="The_Time_With_You"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav" title="Add to My List">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ពេលដែលបាននៅជាមួយអ្នក</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ 8.5</span>
+              <span>2024</span>
+              <span>២ម៉ោង ០០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRENDING NOW (LARGE HORIZONTAL CARDS) -->
+    <section class="section-container bg-secondary" id="trending">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">កំពុងពេញនិយម</h2>
+          <p class="section-subtitle">
+            ភាពយន្តដែលត្រូវបានទស្សនាច្រើនជាងគេនៅកម្ពុជាក្នុងសប្តាហ៍នេះ
+          </p>
+        </div>
+      </div>
+
+      <div class="trending-grid">
+        <!-- Trending 1 -->
+        <div class="trending-card">
+          <div class="trending-poster">
+            <img src="assets/img/Khmer Movies/បងអាឆ្កួត.avif" alt="បងអាឆ្កួត" />
+          </div>
+          <div class="trending-details">
+            <div>
+              <span class="trending-rank">#១ នៅកម្ពុជា</span>
+              <h3 class="trending-title">បងអាឆ្កួត</h3>
+              <div class="trending-meta">
+                <span class="imdb-rating">⭐ ៩.៥</span>
+                <span>២០២៥</span>
+                <span>២ម៉ោង ២២នាទី</span>
+                <span class="meta-badge hd">4K UHD</span>
+                <span>ខ្មែរ / អង់គ្លេស</span>
+              </div>
+              <p class="trending-desc">
+                បន្ទាប់ពីម្តាយបានស្លាប់ និងត្រូវបានឪពុកដែលជាអ្នកញៀនស្រាបោះបង់ចោល
+                រាជបានក្លាយជាអ្នកមើលថែទាំតែម្នាក់គត់សម្រាប់ប្អូនប្រុសរបស់ខ្លួនឈ្មោះ
+                ពេជ្រដែលមានពិការភាពខួរក្បាល។
+                ខណៈពេលដែលបងប្អូនទាំងពីរត្រូវតស៊ូឆ្លងកាត់ការរងការធ្វើបាប
+                ភាពក្រីក្រ និងការជួញដូរមនុស្ស
+                ទំនាក់ទំនងដ៏រឹងមាំរបស់ពួកគេត្រូវប្រឈមនឹងការសាកល្បងដ៏ធំបំផុត
+                នៅពេលដែលឱកាសសម្រាប់ជីវិតដ៏ល្អប្រសើរមួយបានគំរាមកំហែងបំបែកពួកគេចេញពីគ្នាជារៀងរហូត។
+                តើចំណងបងប្អូនរបស់ពួកគេអាចរក្សាបានដែរឬទេ
+                នៅក្នុងពិភពលោកដែលព្យាយាមបំបែកពួកគេចេញពីគ្នា?
+              </p>
+            </div>
+            <div class="overlay-buttons">
+              <a href="#plans" class="btn-card-watch">▶ ទស្សនាឥឡូវនេះ</a>
+              <button class="btn-card-fav" title="Bookmark">❤</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trending 2 -->
+        <div class="trending-card">
+          <div class="trending-poster">
+            <img
+              src="assets/img/Chinese Movies/Hidden_Love.jpg"
+              alt="Hidden_Love"
+            />
+          </div>
+          <div class="trending-details">
+            <div>
+              <span class="trending-rank"
+                >#២ ក្នុងតារាងចំណាត់ថ្នាក់ពិភពលោក</span
+              >
+              <h3 class="trending-title">ស្នេហាលាក់កំបាំង</h3>
+              <div class="trending-meta">
+                <span class="imdb-rating">⭐ ៩.៣</span>
+                <span>២០២៥</span>
+                <span>២ម៉ោង ៤០នាទី</span>
+                <span class="meta-badge hd">4K UHD</span>
+                <span>អង់គ្លេស / ខ្មែរ</span>
+              </div>
+              <p class="trending-desc">
+                រឿងភាគនេះត្រូវបានបង្កើតឡើងដោយផ្អែកលើប្រលោមលោកដែលមានចំណងជើងដូចគ្នា
+                ដែលនិពន្ធដោយ Zhu Yi។
+                សាច់រឿងត្រូវបានរៀបរាប់តាមរយៈទស្សនៈរបស់ក្មេងស្រីវ័យក្មេងម្នាក់ឈ្មោះ
+                Sang Zhi។ តាមរយៈការទំនាក់ទំនងជាមួយ Duan Jiaxu
+                ដែលជាមិត្តភក្តិរបស់បងប្រុសនាងឈ្មោះ Sang Yan នោះ
+                អារម្មណ៍លួចស្រឡាញ់មួយបានកើតឡើងនៅក្នុងចិត្តរបស់នាងដោយមិនដឹងខ្លួន។
+                ដើម្បីអាចចូលរៀននៅសាកលវិទ្យាល័យក្នុងទីក្រុងដែលគាត់រស់នៅ
+                នាងបានតាំងចិត្តខិតខំសិក្សាយ៉ាងខ្លាំង។
+                អ្នកទាំងពីរតែងតែលើកទឹកចិត្តគ្នាទៅវិញទៅមកក្នុងជីវិតប្រចាំថ្ងៃ
+                និងគាំទ្រគ្នាឆ្លងកាត់គ្រាលំបាក
+                ក៏ដូចជាពេលវេលាដែលពោរពេញដោយភាពមិនប្រាកដប្រជា។
+              </p>
+            </div>
+            <div class="overlay-buttons">
+              <a href="#plans" class="btn-card-watch">▶​​ ទស្សនាឥឡូវនេះ</a>
+              <button class="btn-card-fav" title="Bookmark">❤</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATED REGIONAL MOVIES SECTIONS -->
+
+    <!-- 1. KHMER MOVIES SECTION -->
+    <section class="section-container bg-dark" id="regional">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ភាពយន្តខ្មែរ</h2>
+          <p class="section-subtitle">
+            ភាពយន្តខ្នាតធំរបស់កម្ពុជា ភាពយន្តបែបប្រវត្តិសាស្ត្រដ៏អស្ចារ្យ
+            និងភាពយន្តសម័យថ្មី
+          </p>
+        </div>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Khmer 1 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/ចំណងស្នេហ៍ព្រះងាំង.jpg"
+              alt="ចំណងស្នេហ៍ព្រះងាំង"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ចំណងស្នេហ៍ព្រះងាំង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៤៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">មនោសញ្ចេតនា / រឿងភាគ</span>
+              <span class="badge-age">ទាំងអស់</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Khmer 2 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/ទាយាទធ្មប់.jpg"
+              alt="ទាយាទធ្មប់"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ទាយាទធ្មប់</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៩</span>
+              <span>២០២៣</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / ប្រវត្តិសាស្ត្រ</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Khmer 3 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/នារីវេទមន្ត.jpg"
+              alt="នារីវេទមន្ត"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">នារីវេទមន្ត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ 8.7</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៥០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់</span>
+              <span class="badge-age">១៨+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Khmer 4 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/បុត្រីពស់.jpg"
+              alt="បុត្រីពស់"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">បុត្រីពស់</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ០៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">ដំណើរផ្សងព្រេង / ការរស់រាន</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Khmer 5 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/ប្រេតញីស៊ីកូនម្តង៥.jpg"
+              alt="ប្រេតញីស៊ីកូនម្តង៥"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ប្រេតញីស៊ីកូនម្តង៥</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៧</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៥០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់</span>
+              <span class="badge-age">១៨+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Khmer 6 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/ព្រះនាងមុខធ្យូង.jpg"
+              alt="ព្រះនាងមុខធ្យូង"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ព្រះនាងមុខធ្យូង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៧</span>
+              <span>២០២៥</span>
+              <span>១ម៉ោង ៣០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">មនោសញ្ចេតនា / រឿងភាគ</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Khmer 7 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/ភូមិបុរាណ.jpg"
+              alt="ភូមិបុរាណ"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ភូមិបុរាណ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៧</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ០៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Khmer 8 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/ម៉ែក្រឡាភ្លើង.jpg"
+              alt="ម៉ែក្រឡាភ្លើង"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ម៉ែក្រឡាភ្លើង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៥</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៤០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់</span>
+              <span class="badge-age">១៨+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Khmer 9 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/កូននេនម្តាយខ្មោច.avif"
+              alt="កូននេនម្តាយខ្មោច"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">កូននេនម្តាយខ្មោច</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៥</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់ / អារម្មណ៍</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Khmer 10 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/កូនស្រីចងក.avif"
+              alt="កូនស្រីចងក"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">កូនស្រីចងក</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៦</span>
+              <span>១ម៉ោង ៥០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់ / អារម្មណ៍</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. HOLLYWOOD MOVIES SECTION -->
+    <section class="section-container bg-secondary" id="Hollywood_Movies">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ភាពយន្តហូលីវូដ</h2>
+          <p class="section-subtitle">
+            ភាពយន្តល្បីល្បាញកម្រិតពិភពលោក ភាពយន្តបែបវេទមន្ត
+            និងស្នាដៃភាពយន្តសកម្មភាពដ៏អស្ចារ្យពីហូលីវូដ
+          </p>
+        </div>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Hollywood 1 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Hollywood Movies/Harry_Potter.jpg"
+              alt="Harry_Potter"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ហារី ផតធឺ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៥</span>
+              <span>២០១១</span>
+              <span>២ម៉ោង ៤០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">វេទមន្ត / សកម្មភាព</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hollywood 2 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Hollywood Movies/Interstellar.jpg"
+              alt="Interstellar"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">អន្តរតារា</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៨</span>
+              <span>២០២១</span>
+              <span>២ម៉ោង ១៨នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">អវកាស / សកម្មភាព</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hollywood 3 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Hollywood Movies/Parates_Of_The_Caribbean.jpg"
+              alt="Parates_Of_The_Caribbean"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ចោរសមុទ្រការីប៊ីន</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០១២</span>
+              <span>២ម៉ោង ២២នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / សង្គ្រាម</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hollywood 4 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img src="./assets/img/Hollywood Movies/Avatar.jpg" alt="Avatar" />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">អវតារ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៥</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">អាថ៌កំបាំង / វីរបុរស</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Hollywood 5-->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Hollywood Movies/The_Matrix.jpg"
+              alt="The_Matrix"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ដឹ ម៉ាទ្រីស</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">អាថ៌កំបាំង / វីរបុរស</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Hollywood 6-->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Hollywood Movies/The_NUN.jpg"
+              alt="The_NUN"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ដូនជី</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.២</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់ / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Hollywood 7-->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img src="./assets/img/Hollywood Movies/Thor.jpg" alt="Thor" />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ថរ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">វេទមន្ត / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Hollywood 8-->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Hollywood Movies/Titanic.jpg"
+              alt="Titanic"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">កប៉ាល់ទីតានិក</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៤</span>
+              <span>២០០៨</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងស្នេហា / ប្រវត្តិសាស្ត្រ</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Hollywood 9-->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img src="./assets/img/Hollywood Movies/Venom.jpg" alt="Venom" />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">វ៉េណម</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">វេទមន្ត / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Hollywood 10-->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img src="./assets/img/Hollywood Movies/X-Men.jpg" alt="X-Men" />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">មនុស្សអច្ឆរិយៈ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៩</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">វេទមន្ត / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. KOREAN MOVIES SECTION -->
+    <section class="section-container bg-dark" id="Korean_Movies">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ភាពយន្តកូរ៉េ</h2>
+          <p class="section-subtitle">
+            ភាពយន្តសកម្មភាពកូរ៉េដ៏រំភើប រឿងរ៉ាវស្នេហា
+            និងភាពយន្តដែលទទួលបានពានរង្វាន់
+          </p>
+        </div>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Korean 1 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/Alchemy_of_Souls_series.jpg"
+              alt="Alchemy_of_Souls_series"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">មន្តអាគមប្ដូរវិញ្ញាណ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៣</span>
+              <span>២០២៣</span>
+              <span>១ម៉ោង ៥៨នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / រំភើប</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Korean 2 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/All_Of_Us_Are_Dead.jpg"
+              alt="All_Of_Us_Are_Dead"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">យើងទាំងអស់គ្នាបានស្លាប់</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៥</span>
+              <span>២ម៉ោង ១៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់ / សកម្មភាព</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Korean 3 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/Chef_of_Tyranny.jpg"
+              alt="Chef_of_Tyranny"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">មេចុងភៅផ្តាច់ការ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៩</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៤២នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងស្នេហា</span>
+              <span class="badge-age">ទាំងអស់</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Korean 4 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/Friendly_Rivalry.jpg"
+              alt="Friendly_Rivalry"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ការប្រកួតប្រជែងគ្នាដោយមិត្តភាព</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៥</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ០៨នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងរន្ធត់</span>
+              <span class="badge-age">១៨+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Korean 5 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/Head_Over_Heels.jpg"
+              alt="Head_Over_Heels"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">លង់ស្នេហ៍កប់ដួងចិត្ត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៣</span>
+              <span>២ម៉ោង ២០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Korean 6 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/Love_Untangled.jpg"
+              alt="Love_Untangled"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">រឿងស្នេហាយកបែន</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៣</span>
+              <span>២០២៥</span>
+              <span>១ម៉ោង ៥០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Korean 7 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/REVENGE_OF_OTHERS.jpg"
+              alt="REVENGE_OF_OTHERS"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">សងសឹកឱ្យអ្នកដទៃ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Korean 8 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/Train_To_Busan.jpg"
+              alt="Train_To_Busan"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">រថភ្លើងទៅកាន់ទីក្រុងប៊ូសាន</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៦</span>
+              <span>២០២០</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រន្ធត់ / សកម្មភាព</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Korean 9 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/true_Beauty.jpg"
+              alt="true_Beauty"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">សម្រស់ពិត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៣</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Korean 10 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/twenty_five_twenty_one.jpg"
+              alt="twenty_five_twenty_one"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">កូរ៉េ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ម្ភៃប្រាំ ម្ភៃមួយ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៤</span>
+              <span>២០២២</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. JAPANESE MOVIES SECTION -->
+    <section class="section-container bg-secondary" id="Japanese_Movies">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ភាពយន្តជប៉ុន</h2>
+          <p class="section-subtitle">
+            រឿងមហាកាបសាមូរ៉ៃ ភាពយន្តគំនូរជីវចល ដ៏ល្បីល្បាញ
+            និងរឿងរន្ធត់បែបជប៉ុននាពេលអនាគត
+          </p>
+        </div>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Japanese 1 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/Beyond_Goodbye.jpg"
+              alt="Beyond_Goodbye"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">លើសពីការលាគ្នា</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៨</span>
+              <span>២០២៤</span>
+              <span>១ម៉ៅង ៥២នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / មនោសញ្ចេតនា</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Japanese 2 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/From_Me_To_You.jpg"
+              alt="From_Me_To_You"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ពីខ្ញុំជូនទៅអ្នក</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៤</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៤៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / ស្រមើស្រមៃ</span>
+              <span class="badge-age">ទាំងអស់</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Japanese 3 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/Hold_My_Hand_At_Twilight.jpg"
+              alt="Hold_My_Hand_At_Twilight"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ភាសាជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ស្បថស្រឡាញ់ក្រោមពន្លឺសន្ធិយា</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២៥</span>
+              <span>២ម៉ោង ០៤នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">មនោសញ្ចេតនា / សកម្មភាព</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Japanese 4 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/Love_Go_Go_Go.jpg"
+              alt="Love_Go_Go_Go"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ស្នេហានិរន្ត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៩</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Japanese 5 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/Our_Secret_Diary.jpg"
+              alt="Our_Secret_Diary"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">កំណត់ហេតុសម្ងាត់របស់យើង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.២</span>
+              <span>២០២៣</span>
+              <span>១ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Japanese 6 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/The_Night_I_Got_Pregnant_by_the_CEO.jpg"
+              alt="The_Night_I_Got_Pregnant_by_the_CEO"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">
+              រាត្រីដែលខ្ញុំមានផ្ទៃពោះជាមួយនាយកប្រតិបត្តិ
+            </h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៣</span>
+              <span>២០២៥</span>
+              <span>១ម៉ោង ៥០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Japanese 7 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/The_Time_With_You.jpg"
+              alt="The_Time_With_You"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ពេលវេលាជាមួយអ្នក</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៣</span>
+              <span>២ម៉ោង ១៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Japanese 8 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/Timeless.jpg"
+              alt="Timeless"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">អមតៈ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៨</span>
+              <span>២០២៦</span>
+              <span>១ម៉ោង ១៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / អារម្មណ៍</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Japanese 9 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/Why_I_Dress_Up_For_Love.jpg"
+              alt="Why_I_Dress_Up_For_Love"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ហេតុផលដែលខ្ញុំតែងខ្លួនពេលមានស្នេហា</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.២</span>
+              <span>២០២៥</span>
+              <span>២ម៉ោង ០០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១៤+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Japanese 10 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/Your_eyes_tell.jpg"
+              alt="Your_eyes_tell"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាជប៉ុន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">អ្វីដែលភ្នែកអ្នកចង់និយាយ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៣</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ៣០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / សកម្មភាព</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. CHINESE MOVIES SECTION -->
+    <section class="section-container bg-dark" id="Chinese_Movies">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ភាពយន្តចិន</h2>
+          <p class="section-subtitle">
+            រឿងភាគក្បាច់គុន វូស៊ី រឿងព្រេងនិទាន
+            និងរឿងរន្ធត់បែបឧក្រិដ្ឋកម្មដ៏តានតឹង
+          </p>
+        </div>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Chinese 1 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/Hidden_Love.jpg"
+              alt="Hidden_Love"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ស្នេហាលាក់កំបាំង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.២</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១២នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chinese 2 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/Love_In_The_Clouds.jpg"
+              alt="Love_In_The_Clouds"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ស្នេហ៍លើពពក</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ២៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">ស្រមើស្រមៃ / សកម្មភាព</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chinese 3 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/Love_Of_The_Divine_Tree.jpg"
+              alt="Love_Of_The_Divine_Tree"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">1080P</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ស្នេហាដើមឈើទេវតា</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៧</span>
+              <span>២០២៣</span>
+              <span>២ម៉ោង ០០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chinese 4 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/Moonlight.jpg"
+              alt="Moonlight"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ពន្លឺព្រះចន្ទ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៩</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១៨នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / ភាគយន្តបែបអារម្មណ៍</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Chinese 5 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/Moonlight_Mystique.jpg"
+              alt="Moonlight_Mystique"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">អាថ៌កំបាំងពន្លឺព្រះចន្ទ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.១</span>
+              <span>២០២២</span>
+              <span>១ម៉ោង ១៨នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">សកម្មភាព / ភាគយន្តបែបអារម្មណ៍</span>
+              <span class="badge-age">១៣+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Chinese 6 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/My_Journey_to_You.jpg"
+              alt="My_Journey_to_You"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ចំណងស្នេហ៍ឃាតកស្រី</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៣</span>
+              <span>១ម៉ោង ៥០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Chinese 7 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/OUR_SECRET.jpg"
+              alt="OUR_SECRET"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">អាថ៌កំបាំងរបស់យើង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៥</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Chinese 8 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/Pursuit_of_Jade.jpg"
+              alt="Pursuit_of_Jade"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ការតាមប្រមាញ់ត្បូងថ្មខៀវ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៨.៧</span>
+              <span>២០២២</span>
+              <span>១ម៉ោង ១៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Chinese 9 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/THE_BEST_THING.jpg"
+              alt="THE_BEST_THING"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">រឿងល្អបំផុត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.០</span>
+              <span>២០២៣</span>
+              <span>២ម៉ោង ១៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Chinese 10 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/Unforgettable_Love.jpg"
+              alt="Unforgettable_Love"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ស្រឡាញ់មិនអាចបំភ្លេចបាន</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.២</span>
+              <span>២០២១</span>
+              <span>១ម៉ោង ៤៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!--  POPULAR & TOP RATED MOVIES -->
+    <section class="section-container bg-dark" id="top-rated">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ភាពយន្តដែលទទួលបានការវាយតម្លៃខ្ពស់បំផុត</h2>
+          <p class="section-subtitle">
+            ភាពយន្តដែលទទួលបានការវាយតម្លៃខ្ពស់បំផុតពីរោងកុន Khmer101 (IMDb 9.0+)
+          </p>
+        </div>
+      </div>
+
+      <div class="movie-grid">
+        <!-- Top Rated 1 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Khmer Movies/ម៉ែក្រឡាភ្លើង.jpg"
+              alt="ម៉ែក្រឡាភ្លើង"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ម៉ែក្រឡាភ្លើង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ 9.8</span>
+              <span>២០២៥</span>
+              <span>១ម៉ោង ២០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">ប្រវត្តិសាស្ត្រ / រឿងព្រេង</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Top Rated 2 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Chinese Movies/OUR_SECRET.jpg"
+              alt="OUR_SECRET"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាចិន</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">អាថ៌កំបាំងរបស់យើង</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៦</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / មនោសញ្ចេតនា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Top Rated 3 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Japanese Movies/From_Me_To_You.jpg"
+              alt="From_Me_To_You"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ភាសាខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ពីខ្ញុំជូនទៅអ្នក</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៤</span>
+              <span>២០២៤</span>
+              <span>១ម៉ោង ៤៥នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / ស្រមើស្រមៃ</span>
+              <span class="badge-age">ទាំងអស់</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Top Rated 4 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Korean Movies/true_Beauty.jpg"
+              alt="true_Beauty"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">ចិន / ខ្មែរ</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">សម្រស់ពិត</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៤</span>
+              <span>២០២៣</span>
+              <span>២ម៉ោង ១០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">រឿងភាគ / រឿងស្នេហា</span>
+              <span class="badge-age">១២+</span>
+            </div>
+          </div>
+        </article>
+        <!-- Top Rated 5 -->
+        <article class="movie-card">
+          <div class="poster-wrapper">
+            <img
+              src="./assets/img/Hollywood Movies/Harry_Potter.jpg"
+              alt="Harry_Potter"
+            />
+            <div class="card-badges">
+              <span class="badge-quality">4K UHD</span>
+              <span class="badge-lang">អង់គ្លេស</span>
+            </div>
+            <div class="poster-overlay">
+              <div class="overlay-buttons">
+                <a href="#plans" class="btn-card-watch">▶ មើល</a>
+                <button class="btn-card-fav">❤</button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3 class="movie-title">ហារី ផតធឺរ</h3>
+            <div class="movie-meta-row">
+              <span class="card-rating">⭐ ៩.៤</span>
+              <span>២០២៤</span>
+              <span>២ម៉ោង ២០នាទី</span>
+            </div>
+            <div class="card-subtext">
+              <span class="card-genre">វេទមន្ត / សកម្មភាព</span>
+              <span class="badge-age">១៦+</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GENRE CATEGORIES CARDS -->
+    <section class="section-container bg-secondary" id="genres">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ស្វែងរកពីប្រភេទនានា</h2>
+          <p class="section-subtitle">
+            ស្វែងរកភាពយន្តរាប់ពាន់រឿងដែលបានបែងចែកតាមប្រភេទដែលអ្នកពេញចិត្ត
+          </p>
+        </div>
+      </div>
+
+      <div class="genre-grid">
+        <div
+          class="genre-card"
+          style="background-image: url(./assets/img/Explore_Genres/action.jpg)"
+        >
+          <span class="genre-name">សកម្មភាព</span>
+        </div>
+        <div
+          class="genre-card"
+          style="background-image: url(./assets/img/Explore_Genres/comedy.jpg)"
+        >
+          <span class="genre-name">កំប្លែង</span>
+        </div>
+        <div
+          class="genre-card"
+          style="background-image: url(./assets/img/Explore_Genres/horror.jpg)"
+        >
+          <span class="genre-name">រន្ធត់</span>
+        </div>
+        <div
+          class="genre-card"
+          style="background-image: url(./assets/img/Explore_Genres/space.jpg)"
+        >
+          <span class="genre-name">លំហ</span>
+        </div>
+        <div
+          class="genre-card"
+          style="background-image: url(./assets/img/Explore_Genres/emotion.jpg)"
+        >
+          <span class="genre-name">អារម្មណ៍</span>
+        </div>
+        <div
+          class="genre-card"
+          style="background-image: url(./assets/img/Explore_Genres/Romance.jpg)"
+        >
+          <span class="genre-name">រឿងស្នេហា</span>
+        </div>
+        <div
+          class="genre-card"
+          style="
+            background-image: url(./assets/img/Explore_Genres/Thriller.jpg);
+          "
+        >
+          <span class="genre-name">រឿងរន្ធត់</span>
+        </div>
+        <div
+          class="genre-card"
+          style="background-image: url(./assets/img/Explore_Genres/Fantasy.jpg)"
+        >
+          <span class="genre-name">ស្រមើស្រមៃ</span>
+        </div>
+      </div>
+    </section>
+
+    <!--COMING SOON & COUNTDOWN= -->
+    <section class="section-container bg-dark" id="coming-soon">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">មកដល់ឆាប់ៗនេះ</h2>
+          <p class="section-subtitle">
+            ត្រៀមខ្លួនសម្រាប់ភាពយន្តដែលនឹងចាក់បញ្ចាំងនៅរោងភាពយន្ត
+            និងការចេញផ្សាយថ្មីៗពី Khmer101
+          </p>
+        </div>
+      </div>
+
+      <div class="coming-soon-grid">
+        <!-- Coming Soon 1 -->
+        <div class="coming-card">
+          <img
+            src="./assets/img/Coming Soon/Project_Hail_Mary.jpg"
+            alt="Project_Hail_Mary"
+            class="coming-poster"
+          />
+          <div class="coming-info">
+            <span class="release-date-badge"
+              >ចេញផ្សាយនៅថ្ងៃទី ៣០ ខែសីហា ឆ្នាំ ២០២៦</span
+            >
+            <h3 class="coming-title">គម្រោង ហែល ម៉ារី</h3>
+            <p class="coming-desc">
+              គ្រូបង្រៀនវិទ្យាសាស្ត្រម្នាក់បានភ្ញាក់ឡើងតែម្នាក់ឯងនៅលើយានអវកាសមួយ។
+              នៅពេលដែលការចងចាំរបស់គាត់ត្រឡប់មកវិញ
+              គាត់បានដឹងអំពីបេសកកម្មមួយដើម្បីបញ្ឈប់សារធាតុអាថ៌កំបាំងដែលកំពុងបំផ្លាញព្រះអាទិត្យរបស់ផែនដី
+              ហើយគាត់ក៏បានដឹងថា មិត្តភាពដែលមិននឹកស្មានដល់មួយ
+              អាចជាគន្លឹះដ៏សំខាន់។
+            </p>
+            <div class="countdown-box">
+              <div class="time-unit">
+                <div class="time-val">១២</div>
+                <div class="time-lbl">ថ្ងៃ</div>
+              </div>
+              <div class="time-unit">
+                <div class="time-val">០៨</div>
+                <div class="time-lbl">ម៉ោង</div>
+              </div>
+              <div class="time-unit">
+                <div class="time-val">៤២</div>
+                <div class="time-lbl">នាទី</div>
+              </div>
+              <div class="time-unit">
+                <div class="time-val">១៥</div>
+                <div class="time-lbl">វិនាទី</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon 2 -->
+        <div class="coming-card">
+          <img
+            src="./assets/img/Coming Soon/Spider-Man_Brand_New_Day.jpg"
+            alt="Spider-Man_Brand_New_Day"
+            class="coming-poster"
+          />
+          <div class="coming-info">
+            <span class="release-date-badge"
+              >នឹងចេញផ្សាយនៅ ខែកញ្ញា ទី៣១ ឆ្នាំ ២០២៦</span
+            >
+            <h3 class="coming-title">បុរសពីងពាងៈ​ ថ្ងៃថ្មី</h3>
+            <p class="coming-desc">
+              ក្នុងរយៈពេលបួនឆ្នាំបន្ទាប់ពីព្រឹត្តិការណ៍ក្នុងរឿង *No Way Home*
+              លោក Peter រស់នៅតែម្នាក់ឯងទាំងស្រុង។
+              គាត់ការពារទីក្រុងញូវយ៉កដោយមិនបញ្ចេញអត្តសញ្ញាណ
+              ខណៈដែលមនុស្សជាទីស្រឡាញ់របស់គាត់លែងចងចាំអ្វីៗទាំងអស់អំពីគាត់។
+            </p>
+            <div class="countdown-box">
+              <div class="time-unit">
+                <div class="time-val">២៨</div>
+                <div class="time-lbl">ថ្ងៃ</div>
+              </div>
+              <div class="time-unit">
+                <div class="time-val">១៤</div>
+                <div class="time-lbl">ម៉ោង</div>
+              </div>
+              <div class="time-unit">
+                <div class="time-val">២០</div>
+                <div class="time-lbl">នាទី</div>
+              </div>
+              <div class="time-unit">
+                <div class="time-val">០៥</div>
+                <div class="time-lbl">វិនាទី</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STREAMING PRICING  -->
+    <section class="section-container bg-secondary" id="plans">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">ជ្រើសរើសគម្រោងជាវរបស់អ្នក</h2>
+          <p class="section-subtitle">
+            ភាពយន្ត ភាគកូរ៉េ និងភាពយន្តអមដោយសំឡេងភាសាខ្មែរគ្មានដែនកំណត់
+            ដោយគ្មានការផ្សាយពាណិជ្ជកម្ម
+          </p>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Basic Plan -->
+        <div class="pricing-card">
+          <div>
+            <h3 class="plan-name">ធម្មតា</h3>
+            <div class="plan-price">
+              <span class="amount">៣,៩៩ ដុល្លារ</span>
+              <span class="period">/ ខែ</span>
+            </div>
+            <div class="plan-features">
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> 720p HD គុណភាពនៃការផ្សាយ
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span>ទស្សនានៅលើទូរស័ព្ទ
+                និងថេប្លេត
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> មើលក្នុងពេលតែមួយបាន ១
+                អេក្រង់
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span>
+                គាំទ្រចំណងជើងរងភាសាខ្មែរពេញលេញ
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> អាចលុបចោលបានគ្រប់ពេល
+              </div>
+            </div>
+          </div>
+          <button class="btn-plan btn-plan-outline">ជាវកញ្ចប់ធម្មតា</button>
+        </div>
+
+        <!-- Standard Plan (Popular) -->
+        <div class="pricing-card popular">
+          <span class="popular-badge">ពេញនិយមបំផុត</span>
+          <div>
+            <h3 class="plan-name">ស្តង់ដារ</h3>
+            <div class="plan-price">
+              <span class="amount">៧,៩៩ ដុល្លារ</span>
+              <span class="period">/ ខែ</span>
+            </div>
+            <div class="plan-features">
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> 1080p Full HD Resolution
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> ទស្សនានៅលើទូរទស្សន៍
+                កុំព្យូទ័រ និងទូរស័ព្ទដៃ
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span>មើលលើអេក្រង់ ២ ក្នុងពេលតែមួយ
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span>
+                ការទាញយកសម្រាប់ប្រើពេលគ្មានអ៊ីនធឺណិត (Unlimited)
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> មានបញ្ចូលសំឡេងភាសាខ្មែរ
+              </div>
+            </div>
+          </div>
+          <button class="btn-plan btn-plan-filled">ទទួលកញ្ចប់ស្តង់ដារ</button>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="pricing-card">
+          <div>
+            <h3 class="plan-name">គុណភាពខ្ពស់កម្រិត 4K</h3>
+            <div class="plan-price">
+              <span class="amount">១២,៩៩ ដុល្លារ</span>
+              <span class="period">/ ខែ</span>
+            </div>
+            <div class="plan-features">
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> 4K Ultra HD + HDR + Spatial
+                Audio
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> ឧបករណ៍ទាំងអស់ (Smart TV,
+                ទូរស័ព្ទដៃ, កុំព្យូទ័រ)
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span>
+                មើលបានក្នុងពេលតែមួយលើអេក្រង់ចំនួន ៤
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span>
+                មើលបានក្នុងពេលតែមួយលើអេក្រង់ចំនួន ៤
+              </div>
+              <div class="plan-feature-item">
+                <span class="feature-check">✓</span> សិទ្ធិពិសេសសម្រាប់សមាជិក
+                VIP ទទួលបានផលិតផលថ្មីមុនគេ Releases
+              </div>
+            </div>
+          </div>
+          <button class="btn-plan btn-plan-outline">
+            ដំឡើងទៅកម្រិត Premium 4K
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!--  CONTACT SECTION -->
+    <section class="section-container bg-dark" id="contact">
+      <div class="newsletter-box glow-effect">
+        <h2 class="newsletter-title">ទាក់ទងផ្នែកជំនួយ</h2>
+        <p class="newsletter-subtitle">
+          មានសំណួរ ឬត្រូវការជំនួយមែនទេ? សូមផ្ញើសារមកកាន់យើង
+          ហើយក្រុមការងារផ្នែកជំនួយរបស់យើងនឹងឆ្លើយតបទៅកាន់អ្នកវិញក្នុងរយៈពេល ២៤
+          ម៉ោង។
+        </p>
+
+        <div class="contact-columns">
+          <div class="contact-info">
+            <p><strong>អ៊ីមែល:</strong> khmer101@gmail.com</p>
+            <p><strong>ទូរស័ព្ទ:</strong> 096 283 4874</p>
+            <p><strong>អាសយដ្ឋាន:</strong> ភ្នំពេញ ប្រទេសកម្ពុជា</p>
+          </div>
+
+          <form action="#" class="newsletter-form contact-form">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input
+              type="email"
+              name="email"
+              placeholder="អ៊ីមែលរបស់អ្នក"
+              required
+            />
+            <button type="submit">ផ្ញើសារ</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">Khmer<span>101</span></a>
+          <p class="footer-desc">
+            Khmer101
+            គឺជាគោលដៅដ៏ល្អបំផុតសម្រាប់អ្នកស្រឡាញ់ភាពយន្តទាំងក្នុងប្រទេសកម្ពុជា
+            និងទូទាំងពិភពលោក។ លោកអ្នកអាចទស្សនាភាពយន្តល្បីៗរាប់ពាន់រឿង
+            ភាពយន្តដើមរបស់ខ្មែរដែលមានតែនៅទីនេះ និងភាពយន្តអាស៊ីក្នុងគុណភាពរូបភាព
+            4K ដ៏ច្បាស់ត្រជាក់ភ្នែក។
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.facebook.com/share/1DfvHsW9u7/"
+              class="social-icon"
+              title="Facebook"
+              target="_blank"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+            <a
+              href="https://t.me/naravy369"
+              class="social-icon"
+              title="Telegram"
+              target="_blank"
+              ><i class="fa-brands fa-telegram"></i
+            ></a>
+            <a
+              href="https://youtube.com/@vmusic369?si=-l2SGj7JudEsE8sg"
+              class="social-icon"
+              title="YouTube"
+              target="_blank"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/naravy__?igsh=bnR6MXUweWZnbjFu"
+              class="social-icon"
+              title="Instagram"
+              target="_blank"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://www.tiktok.com/@keyma0309?_r=1&_t=ZS-98r6iZuZ0ni"
+              class="social-icon"
+              title="TikTok"
+              target="_blank"
+              ><i class="fa-brands fa-tiktok"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>តំណភ្ជាប់រហ័ស</h4>
+          <div class="footer-links">
+            <a href="#hero">ទំព័រដើម</a>
+            <a href="#featured">ភាពយន្តលេចធ្លោ</a>
+            <a href="#trending">កំពុងពេញនិយម</a>
+            <a href="#plans">គម្រោងជាវ</a>
+            <a href="#coming-soon">ភាពយន្តដែលនឹងមកដល់</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>ប្រភេទភាពយន្ត</h4>
+          <div class="footer-links">
+            <a href="#regional">ភាពយន្តខ្មែរ</a>
+            <a href="#Hollywood_Movies">ភាពយន្តហូលីវូដ</a>
+            <a href="#Korean_Movies">ភាពយន្តកូរ៉េ</a>
+            <a href="#Japanese_Movies">ភាពយន្តជប៉ុន</a>
+            <a href="#Chinese_Movies">ភាពយន្តចិន</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>សេវាកម្មអតិថិជន</h4>
+          <div class="footer-links">
+            <a href="#contact">ទាក់ទងផ្នែកជំនួយ</a>
+            <a href="#footer">គោលការណ៍ឯកជនភាព</a>
+            <a href="#footer">លក្ខខណ្ឌនៃសេវាកម្ម</a>
+            <a href="#footer">ឧបករណ៍ដែលគាំទ្រ</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Khmer101 Entertainment. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
